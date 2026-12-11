@@ -12,8 +12,6 @@ A university-level course on designing documentation that works for both human r
 
 **Topics covered:** Information modelling · Topic types · YAML metadata · AI-assisted authoring · MkDocs · GitHub Pages · RAG-ready documentation
 
-**Offered at:** University of Strasbourg
-
 > Fork the repository to get your exercise files and templates.
 
 ---
